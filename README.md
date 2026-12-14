@@ -39,6 +39,7 @@ styles, materials, layouts, or furniture directions.
 - [RoomGPT](https://www.roomgpt.io/) - Lightweight room redesign previews from
   uploaded photos.
 - [Remodel AI](https://remodelai.app/) - Renovation visualization for rooms,
+- [Klarviz](https://klarviz.app/) - AI visualization for rooms, kitchens, and gardens — upload a photo of an existing space, describe the change (new flooring, repainted walls, landscaping), and preview a photo-realistic result.
   exteriors, and materials.
 - [DecorMatters](https://www.decormatters.com/) - Interior design community and
   AI-powered room design ideas.
@@ -154,4 +155,3 @@ tools that no longer have a working public page.
 - real estate photo AI tools
 - renovation visualization tools
 - room planner AI
-
