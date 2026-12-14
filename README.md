@@ -59,6 +59,8 @@ visualization.
   drawing tool.
 - [Archilogic](https://www.archilogic.com/) - Space data and floor plan tools
   for built-environment workflows.
+- [Floorplan 3D](https://floorplan-3d.com/) - Free browser-based floor plan editor and
+  2D-to-3D converter with AI room detection, furnishing, and 3D walkthrough.
 
 ## Virtual Staging And Real Estate Visuals
 
