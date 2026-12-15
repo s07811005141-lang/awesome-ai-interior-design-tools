@@ -40,6 +40,7 @@ styles, materials, layouts, or furniture directions.
   uploaded photos.
 - [Remodel AI](https://remodelai.app/) - Renovation visualization for rooms,
   exteriors, and materials.
+- [Klarviz](https://klarviz.app) - AI visualization for room and garden renovations from uploaded photos. Describe the change, get a photorealistic before/after rendering.
 - [DecorMatters](https://www.decormatters.com/) - Interior design community and
   AI-powered room design ideas.
 
